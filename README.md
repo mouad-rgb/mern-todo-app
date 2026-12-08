@@ -118,6 +118,8 @@ MongoDB stores **documents** (JSON-like objects) in **collections**. Mongoose ad
 
 The `user` field on each task is what links data to its owner.
 
+![Users](screenshots/atlas-users.png)
+
 ### Password security with bcrypt
 
 Passwords are **never stored in plain text**. On registration, `bcrypt.hash(password, 10)` produces a hash that includes a random **salt**, so two identical passwords give different hashes and rainbow-table attacks fail. Hashing is one-way: at login, the typed password is checked with `bcrypt.compare` against the stored hash. Login errors use the same message for a wrong email and a wrong password, so an attacker cannot tell which emails exist.
