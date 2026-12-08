@@ -18,6 +18,21 @@ This project was built to understand how the four MERN tools work together, and 
 - Loading states and clear error messages
 
 ---
+## Screenshots
+
+| Login | Register |
+|---|---|
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
+
+| Tasks (dark) | Tasks (light) |
+|---|---|
+| ![Tasks](screenshots/todos.png) | ![Light theme](screenshots/todos-light.png) |
+
+Profile menu:
+
+![Profile menu](screenshots/profile-menu.png)
+
+---
 
 ## Tech stack
 
